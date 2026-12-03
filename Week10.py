@@ -45,7 +45,7 @@ print("Model Accuracy on Test Set:", model.score(x_test, y_test))
 #return prediction
 
 outputs = gr.Textbox()
-app = gr.Interface(fn=diabetes,inputs=['number','number','number','number','number','number','number','number'],outputs=outputs,description="This is a diabetes model")
+app = gr.Interface(fn=diabetesgit ,inputs=['number','number','number','number','number','number','number','number'],outputs=outputs,description="This is a diabetes model")
 
 #To provide a shareable link
-app.launch(share=True)
+app.launch(shgare=True)
