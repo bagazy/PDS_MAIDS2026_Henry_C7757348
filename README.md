@@ -25,9 +25,7 @@ saving and deployment.
   `Week 9`    Model serialization and related materials
   `Week 10`   Model deployment and GUI development
 
-*Note: The topic names above follow the folder labels visible in the
-repository screenshot. Some labels were cut off in the screenshot, and
-Week 5 was not visible.*
+
 
 ## Technologies and Topics
 
@@ -47,7 +45,7 @@ Week 5 was not visible.*
 3.  Run the scripts in a Python environment such as Jupyter Notebook, VS
     Code or Google Colab, where appropriate.
 4.  Practise by modifying the examples and completing the exercises.
-5.  Keep each week's work in its corresponding folder.
+
 
 ## Purpose
 
