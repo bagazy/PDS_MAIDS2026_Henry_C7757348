@@ -9,7 +9,7 @@ separately.
 
 The repository follows a learning progression from Python coding
 practices and data handling to preprocessing, machine learning, model
-saving and deployment.
+saving, deployment and finally a fraud case test scenario.
 
 ## Repository Structure
 
@@ -24,6 +24,7 @@ saving and deployment.
   `Week 8`    Machine learning in Python
   `Week 9`    Model serialization and related materials
   `Week 10`   Model deployment and GUI development
+   Final project fraud case scenario
 
 
 
@@ -37,6 +38,7 @@ saving and deployment.
 -   **Model serialization** --- saving and loading trained models
 -   **Model deployment** --- making models accessible through a
     graphical user interface (GUI)
+-   **fraud case study scenario**
 
 ## How to Use This Repository
 
